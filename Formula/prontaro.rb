@@ -1,27 +1,27 @@
 class Prontaro < Formula
   desc "Static IPv4 egress and HTTPS/TCP tunnels for your local servers"
   homepage "https://prontaro.com"
-  version "0.14.6"
+  version "0.15.0"
 
   on_macos do
     on_arm do
-      url "https://dl.prontaro.net/cli/v0.14.6/prontaro_darwin_arm64.tar.gz"
-      sha256 "87f26cb5ad7db4b8b80706b9f8f83740d575edef944075dcc5d9c9e975ed3e77"
+      url "https://dl.prontaro.net/cli/v0.15.0/prontaro_darwin_arm64.tar.gz"
+      sha256 "f1c7106190a43aa378c4fc44df5713e42c32071dab3dae38ea3abbdc5b7affb1"
     end
     on_intel do
-      url "https://dl.prontaro.net/cli/v0.14.6/prontaro_darwin_amd64.tar.gz"
-      sha256 "e0b4ef51bc2f0d964b58cea3f3937d62c0a6ed5e4d852a6465e50f665d985178"
+      url "https://dl.prontaro.net/cli/v0.15.0/prontaro_darwin_amd64.tar.gz"
+      sha256 "ab0c3db10a5cebabdcac40a61ef3e6973601663be20c51b5197b792176cbd494"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.prontaro.net/cli/v0.14.6/prontaro_linux_arm64.tar.gz"
-      sha256 "7c7fc90cb37dcd5005cd0ebf07225dc5a0f40452bc758ff05a3e10324c31c8e8"
+      url "https://dl.prontaro.net/cli/v0.15.0/prontaro_linux_arm64.tar.gz"
+      sha256 "ac61035167102058debc03480b3dc4286f6ca3090e2909034593f8bcf0998229"
     end
     on_intel do
-      url "https://dl.prontaro.net/cli/v0.14.6/prontaro_linux_amd64.tar.gz"
-      sha256 "f810a418c76538e5289202ea67c7ed7d4af9a7a6c2ebc0e7fb6901e4187ea29f"
+      url "https://dl.prontaro.net/cli/v0.15.0/prontaro_linux_amd64.tar.gz"
+      sha256 "561dc0eba7c04e297f1c1e9e0ed2c01ab7f7bb6e29aec7573cf6dd9b147dafb5"
     end
   end
 
